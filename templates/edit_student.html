@@ -1,0 +1,30 @@
+{% extends 'base.html' %} {% block title %}Add Student{% endblock %} {% block
+content %}
+
+<h1>Add Student</h1>
+
+<form method="POST" action="/student/{{student.id}}/edit-student">
+
+    <input
+        type="text"
+        name="name"
+        value="{{ student.name }}"
+    >
+
+    <input
+        type="text"
+        name="course"
+        value="{{ student.course }}"
+    >
+
+    <input
+        type="number"
+        name="age"
+        value="{{ student.age }}"
+    >
+
+    <button>Update Student</button>
+
+</form>
+
+{% endblock %}

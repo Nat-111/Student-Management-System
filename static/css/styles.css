@@ -1,0 +1,472 @@
+/* =========================
+   Google Font
+========================= */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* =========================
+   Reset
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================
+   Body
+========================= */
+
+body{
+    font-family:"Inter",sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+    min-height:100vh;
+}
+
+/* =========================
+   Navigation
+========================= */
+
+nav{
+    height:75px;
+    background:#ffffff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 70px;
+
+    box-shadow:0 2px 15px rgba(0,0,0,.05);
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav h2{
+    color:#2563eb;
+    font-size:30px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    align-items:center;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#2563eb;
+}
+
+.welcome{
+    color:#2563eb;
+    font-weight:600;
+}
+
+/* =========================
+   Main
+========================= */
+
+main{
+    width:min(1200px,90%);
+    margin:auto;
+    padding:60px 0;
+}
+
+/* =========================
+   Hero
+========================= */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:58px;
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+.hero p{
+    font-size:18px;
+    color:#64748b;
+    max-width:650px;
+    margin:auto;
+    line-height:1.7;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.buttons{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.buttons a,
+.submit-btn,
+button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.submit-btn,
+.buttons a{
+
+    background:#2563eb;
+    color:white;
+}
+
+.submit-btn:hover,
+.buttons a:hover{
+
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+/* Edit */
+
+.edit-btn{
+
+    background:#22c55e;
+    color:white;
+}
+
+.edit-btn:hover{
+
+    background:#16a34a;
+}
+
+/* Delete */
+
+.delete-btn{
+
+    background:#ef4444;
+    color:white;
+}
+
+.delete-btn:hover{
+
+    background:#dc2626;
+}
+
+/* =========================
+   Forms
+========================= */
+
+.form-container{
+
+    max-width:550px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.form-container h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#0f172a;
+}
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+label{
+
+    font-weight:600;
+}
+
+input{
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+input:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+}
+
+/* =========================
+   Table
+========================= */
+
+.table-container{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+    overflow-x:auto;
+}
+
+.table-container h2{
+
+    margin-bottom:25px;
+}
+
+.students-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+.students-table thead{
+
+    background:#2563eb;
+
+    color:white;
+}
+
+.students-table th{
+
+    padding:18px;
+
+    text-align:left;
+
+    font-weight:600;
+}
+
+.students-table td{
+
+    padding:18px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.students-table tbody tr{
+
+    transition:.3s;
+}
+
+.students-table tbody tr:hover{
+
+    background:#f8fafc;
+}
+
+/* =========================
+   Actions
+========================= */
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+}
+
+/* =========================
+   Flash Messages
+========================= */
+
+.flash-messages{
+
+    width:min(800px,90%);
+
+    margin:30px auto;
+}
+
+.flash{
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    border-radius:10px;
+
+    font-weight:500;
+}
+
+.flash.success{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+    border-left:6px solid #16a34a;
+}
+
+.flash.danger,
+.flash.error{
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+    border-left:6px solid #dc2626;
+}
+
+.flash.warning{
+
+    background:#fef9c3;
+
+    color:#854d0e;
+
+    border-left:6px solid #eab308;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media(max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:20px;
+    }
+
+    nav ul{
+
+        flex-direction:column;
+
+        margin-top:20px;
+    }
+
+    .hero h1{
+
+        font-size:38px;
+    }
+
+    .buttons{
+
+        flex-direction:column;
+    }
+
+    .actions{
+
+        flex-direction:column;
+    }
+}
+
+/* ===========================
+   DASHBOARD
+=========================== */
+
+.dashboard {
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.dashboard-header {
+    margin-bottom: 35px;
+}
+
+.dashboard-header h1 {
+    font-size: 2rem;
+    color: #1e293b;
+}
+
+.dashboard-header p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+/* Cards */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.dashboard-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-8px);
+}
+
+.dashboard-card h3 {
+    color: #64748b;
+    font-size: 1rem;
+}
+
+.dashboard-card h1 {
+    margin-top: 15px;
+    font-size: 3rem;
+    color: #2563eb;
+}
+
+/* Recent students */
+
+.table-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+}
+
+.table-card h2 {
+    margin-bottom: 20px;
+}

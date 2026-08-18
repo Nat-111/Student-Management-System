@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<div class="dashboard">
+
+    <div class="dashboard-header">
+        <div>
+            <h1>Dashboard</h1>
+            <p>Welcome back, {{ session.username }} 👋</p>
+        </div>
+    </div>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h3>Total Students</h3>
+            <h1>{{ total_students.total_students }}</h1>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Total Users</h3>
+            <h1>{{ total_users.total_users }}</h1>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Total Courses</h3>
+            <h1>{{ total_courses.total_courses }}</h1>
+        </div>
+
+    </div>
+
+    <div class="table-card">
+
+        <h2>Recent Students</h2>
+
+        <table class="students-table">
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Course</th>
+                    <th>Age</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                {% for student in recent_students %}
+
+                <tr>
+
+                    <td>{{ student.id }}</td>
+                    <td>{{ student.name }}</td>
+                    <td>{{ student.course }}</td>
+                    <td>{{ student.age }}</td>
+
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+{% endblock %}

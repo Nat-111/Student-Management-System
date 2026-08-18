@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        <h2>SMS</h2>
+    </div>
+
+    <ul>
+
+        <li>
+            <a href="{{ url_for('home') }}">Home</a>
+        </li>
+
+        {% if "user_id" in session %}
+
+            
+            <li>
+                <a href="{{ url_for('students') }}">Students</a>
+            </li>
+
+            <li>
+                <a href="{{ url_for('dashboard') }}">Dashboard</a>
+            </li>
+
+
+            <li>
+                <a href="{{ url_for('add_student') }}">Add Student</a>
+            </li>
+
+            <li class="welcome">
+                Welcome, {{ session["username"] }}
+            </li>
+
+            <li>
+                <a href="{{ url_for('logout') }}">Logout</a>
+            </li>
+
+        {% else %}
+
+            <li>
+                <a href="{{ url_for('login') }}">Login</a>
+            </li>
+
+            <li>
+                <a href="{{ url_for('register') }}">Register</a>
+            </li>
+
+        {% endif %}
+
+    </ul>
+
+</nav>
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+
+        <div class="flash-messages">
+
+            {% for category, message in messages %}
+
+                <div class="flash {{ category }}">
+                    {{ message }}
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+    {% endif %}
+{% endwith %}
+
+<main>
+
+    {% block content %}
+    {% endblock %}
+
+</main>
+
+</body>
+</html>
