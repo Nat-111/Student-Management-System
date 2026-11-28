@@ -122,6 +122,7 @@ def dashboard():
         recent_students=recent_students
     )
 
+
 @app.route('/add-student', methods=['GET', 'POST'])
 @login_required
 def add_student():
@@ -133,6 +134,10 @@ def add_student():
 
         if name == "" or course == "" or age == "":
             flash("Please fill all the fields.", "danger")
+            return render_template("add_student.html")
+
+        if not age.isdigit() or int(age) < 16 or int(age) > 60:
+            flash("Age must be between 16 and 60.", "danger")
             return render_template("add_student.html")
 
         conn = mysql.get_db()
