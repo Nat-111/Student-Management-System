@@ -20,3 +20,9 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Node.js
+node_modules/
+
+# Pytest
+.pytest_cache/
