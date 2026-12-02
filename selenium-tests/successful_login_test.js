@@ -1,3 +1,4 @@
+
 const { Builder, By, until } = require("selenium-webdriver");
 
 async function testSuccessfulLogin() {
@@ -7,19 +8,23 @@ async function testSuccessfulLogin() {
 
     try {
         await driver.get("http://127.0.0.1:5000/login");
+        await driver.sleep(2000);
 
         await driver.findElement(By.name("email"))
             .sendKeys("mnomi4884@gmail.com");
+        await driver.sleep(2000);
 
         await driver.findElement(By.name("password"))
             .sendKeys("nomi123456");
+        await driver.sleep(2000);
 
         await driver.findElement(By.css("button"))
             .click();
+        await driver.sleep(2000);
 
         await driver.wait(
             until.urlContains("/students"),
-            5000
+            2000
         );
 
         console.log("Successful login test: PASSED");
@@ -29,6 +34,7 @@ async function testSuccessfulLogin() {
         console.log(error.message);
 
     } finally {
+        await driver.sleep(2000);
         await driver.quit();
     }
 }

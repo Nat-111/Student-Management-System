@@ -16,6 +16,9 @@ async function testLoginPage() {
 
         console.log("Login page test: PASSED");
 
+        // Keep browser open for 10 seconds
+        await driver.sleep(10000);
+
     } catch (error) {
         console.log("Login page test: FAILED");
         console.log(error.message);
