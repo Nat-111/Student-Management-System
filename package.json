@@ -1,0 +1,26 @@
+{
+  "name": "student-management-system",
+  "version": "1.0.0",
+  "description": "A full-stack web application built with **Flask** and **MySQL** that allows administrators to manage student records with a clean dashboard, authentication system, and full CRUD functionality.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Web-Builder22/Student-Management-System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Web-Builder22/Student-Management-System/issues"
+  },
+  "homepage": "https://github.com/Web-Builder22/Student-Management-System#readme",
+  "dependencies": {
+    "selenium-webdriver": "^4.54.0"
+  }
+}
